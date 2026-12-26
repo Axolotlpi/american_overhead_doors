@@ -70,7 +70,7 @@ export default function Navbar({ contactData }) {
 
         {/* Logo */}
         <a href="#" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-          <img src={logo} alt="American Overhead Doors Logo" style={{ height: scrolled && !isMobile ? '2rem' : '3.5rem', width: 'auto', transition: 'height 0.3s ease' }} />
+          <img src={logo} alt="American Home Overhead Doors Logo" style={{ height: scrolled && !isMobile ? '2rem' : '3.5rem', width: 'auto', transition: 'height 0.3s ease' }} />
         </a>
 
         {/* Desktop Links */}

@@ -12,13 +12,13 @@ export default function Hero({ heroData }) {
     return () => window.removeEventListener('resize', handleResize);
   }, []);
 
-  const headline = heroData?.headline ?? 'American Overhead Doors';
+  const headline = heroData?.headline ?? 'American Home Overhead Doors';
   const bodyText = heroData?.bodyText ?? '';
   const ctaText = heroData?.ctaText ?? 'Services';
   const imgSrc = heroData?.image?.asset
     ? urlFor(heroData.image).auto('format').width(900).url()
     : null;
-  const imgAlt = heroData?.image?.alt ?? 'American Overhead Doors';
+  const imgAlt = heroData?.image?.alt ?? 'American Home Overhead Doors';
 
   if (isMobile) {
     return (

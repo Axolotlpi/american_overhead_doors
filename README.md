@@ -1,6 +1,6 @@
-# American Overhead Doors
+# American Home Overhead Doors
 
-Single-page React website for American Overhead Doors, with a separately deployed Sanity Studio. Vite builds the frontend; Tailwind and component styles provide the presentation.
+Single-page React website for American Home Overhead Doors, with a separately deployed Sanity Studio. Vite builds the frontend; Tailwind and component styles provide the presentation.
 
 ## Local development
 
