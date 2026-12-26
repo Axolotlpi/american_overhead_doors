@@ -7,7 +7,7 @@ const SINGLETONS = new Set(['hero', 'aboutUs', 'siteServices', 'siteGallery', 'c
 
 export default defineConfig({
   name: 'default',
-  title: 'American Overhead Doors',
+  title: 'American Home Overhead Doors',
 
   projectId: '7vgbicbo',
   dataset: 'production',

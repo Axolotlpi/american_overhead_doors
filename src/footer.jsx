@@ -20,7 +20,7 @@ export default function Footer({ contactData }) {
       <div style={{ flexShrink: 0 }}>
         <img
           src={logo}
-          alt="American Overhead Doors Logo"
+          alt="American Home Overhead Doors Logo"
           style={{ height: '3rem', width: 'auto' }}
         />
       </div>
@@ -37,7 +37,7 @@ export default function Footer({ contactData }) {
             textTransform: 'uppercase',
           }}
         >
-          &copy; {new Date().getFullYear()} American Overhead Doors Inc.
+          &copy; {new Date().getFullYear()} American Home Overhead Doors
         </p>
         <p
           style={{
